@@ -43,7 +43,8 @@ return "<function builtin>";
 3. Now in the file: `./terlang/src/Interpreter.cpp` add to the constructor of the class `Interpreter::Interpreter()` as a string the name you want to call in `script.ter` and define the type for the class you created:
 ```cpp
 // At the end of all that are already defined
-global->define("helloworld", std::shared_ptr<HelloWorld>{}); ```
+global->define("helloworld", std::shared_ptr<HelloWorld>{}); 
+```
 
 4. And finally, when executing the member function: `std::any Interpreter::visitCallExpr(std::shared_ptr<Call> expr)` create a new `else if` block before the final `else`, the call:
 ```cpp
