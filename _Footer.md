@@ -1,0 +1,1 @@
+1. [Hack Terlang and implement its built-in functions](https://github.com/terroo/terlang/wiki/Wiki-Terlang(dev-mode))
