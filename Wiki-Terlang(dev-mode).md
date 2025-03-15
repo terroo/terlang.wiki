@@ -51,7 +51,7 @@ return "<function builtin>";
 
 Recompile and test with the generated binary.
 
-After creating a test file, e.g. `main.ter`, add this:
+After creating a test file, e.g. `helloworld.ter`, add this:
 ```cpp
 auto hello = helloworld()
 output(hello)
